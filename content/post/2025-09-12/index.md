@@ -15,7 +15,7 @@ image:
 projects: []
 ---
 
-I co-instructed a workshop at the [NIH Research Festival](https://researchfestival.nih.gov/) 2025 entitled "Geospatial for Everyone: Enhancing Your 'Non-spatial' Research with Geospatial Data" with [Dr. Nathaniel MacNell](https://orcid.org/0009-0007-9851-1376). 
+I co-instructed a workshop at the [NIH Research Festival](https://researchfestival.nih.gov/2025) 2025 entitled "Geospatial for Everyone: Enhancing Your 'Non-spatial' Research with Geospatial Data" with [Dr. Nathaniel MacNell](https://orcid.org/0009-0007-9851-1376). 
 
 <!--more-->
 
