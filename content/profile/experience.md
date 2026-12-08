@@ -19,7 +19,7 @@ date_format = "Jan 2006"
 #   Begin/end multi-line descriptions with 3 quotes `"""`.
 [[experience]]
   title = "Senior Epidemiologist"
-  company = "DLH, LLC"
+  company = "DLH Corporation"
   company_url = "https://www.dlhcorp.com/"
   location = "Bethesda, MD"
   date_start = "2022-12-05"

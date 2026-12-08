@@ -9,7 +9,7 @@ subtitle: ''
 summary: ''
 featured: no
 image:
-  caption: 'Image credit: [**DLH, LLC**](https://www.dlhcorp.com/)'
+  caption: 'Image credit: [**DLH Corporation**](https://www.dlhcorp.com/)'
   focal_point: ''
   preview_only: false
 projects: []
@@ -19,4 +19,4 @@ I completed my postdoctoral fellowship at the [National Cancer Institute](https:
 
 <!--more-->
 
-I am now a Senior Epidemiologist at [DLH, LLC](https://www.dlhcorp.com) (formerly Social and Scientific Systems, Inc.), in Bethesda, Maryland.
+I am now a Senior Epidemiologist at [DLH Corporation](https://www.dlhcorp.com), in Bethesda, Maryland.
